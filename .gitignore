@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Private: keys, farmer phone numbers, recorded audio, logs
+.env
+data/farmers.db
+audio_out/
+weekly_job.log
+
+# N-FAR portal private data and farmer-uploaded media
+data/nfar_portal.db
+data/uploads/
+
+data/harvest_traceability.db
